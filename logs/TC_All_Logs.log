@@ -7189,3 +7189,200 @@
 2025-08-18 11:46:50,433 - INFO - Ending browser session...
 2025-08-18 11:46:50,433 - INFO - ...................
 2025-08-18 11:46:50,433 - INFO - ...................
+2025-08-20 11:01:19,048 - INFO - Starting browser session with chrome...
+2025-08-20 11:01:43,831 - INFO - chrome browser launched successfully.
+2025-08-20 11:01:45,285 - INFO - URL opened successfully.
+2025-08-20 11:01:45,292 - INFO - TC_MB_CUS_001 Started..
+2025-08-20 11:01:45,292 - INFO - Verify customer registration fails with invalid (Empty) Full Name and valid Email Address, Password and Initial Deposit.
+2025-08-20 11:01:45,332 - INFO - Open Your Account Button Clicked successfully.
+2025-08-20 11:01:47,399 - INFO - Empty Full Name Enter successfully.
+2025-08-20 11:01:47,433 - INFO - Valid Email Enter successfully.
+2025-08-20 11:01:47,458 - INFO - Valid Password Enter successfully.
+2025-08-20 11:01:47,480 - INFO - Valid Initial Deposit Amount Enter successfully.
+2025-08-20 11:01:47,512 - INFO - Click on Register button successfully.
+2025-08-20 11:01:47,521 - INFO - Test Passed. Expected Error Message match with Actual Error Message.
+2025-08-20 11:01:47,521 - INFO - TC_MB_CUS_001 Completed..
+2025-08-20 11:01:47,522 - INFO - Script complete.
+2025-08-20 11:01:47,595 - INFO - Ending browser session...
+2025-08-20 11:01:47,595 - INFO - ...................
+2025-08-20 11:01:47,595 - INFO - ...................
+2025-08-20 11:01:47,597 - INFO - Starting browser session with chrome...
+2025-08-20 11:01:47,950 - INFO - chrome browser launched successfully.
+2025-08-20 11:01:48,996 - INFO - URL opened successfully.
+2025-08-20 11:01:48,996 - INFO - TC_MB_CUS_002 Started..
+2025-08-20 11:01:48,997 - INFO - Verify customer registration fails with invalid Email Address (Empty) and valid Full Name, Password and Initial Deposit.
+2025-08-20 11:01:49,034 - INFO - Open Your Account Button Clicked successfully.
+2025-08-20 11:01:51,102 - INFO - Valid Full Name Enter successfully.
+2025-08-20 11:01:51,123 - INFO - Empty Email Enter successfully.
+2025-08-20 11:01:51,151 - INFO - Valid Password Enter successfully.
+2025-08-20 11:01:51,176 - INFO - Valid Initial Deposit Amount Enter successfully.
+2025-08-20 11:01:51,213 - INFO - Click on Register button successfully.
+2025-08-20 11:01:51,220 - INFO - Test Passed. Expected Error Message match with Actual Error Message.
+2025-08-20 11:01:51,220 - INFO - TC_MB_CUS_002 Completed..
+2025-08-20 11:01:51,221 - INFO - Script complete.
+2025-08-20 11:01:51,277 - INFO - Ending browser session...
+2025-08-20 11:01:51,277 - INFO - ...................
+2025-08-20 11:01:51,277 - INFO - ...................
+2025-08-20 11:01:51,278 - INFO - Starting browser session with chrome...
+2025-08-20 11:01:51,666 - INFO - chrome browser launched successfully.
+2025-08-20 11:01:52,707 - INFO - URL opened successfully.
+2025-08-20 11:01:52,707 - INFO - TC_MB_CUS_003 Started..
+2025-08-20 11:01:52,707 - INFO - Verify customer registration fails with invalid Email Address (Wrong, without @) and valid Full Name, Password and Initial Deposit.
+2025-08-20 11:01:52,747 - INFO - Open Your Account Button Clicked successfully.
+2025-08-20 11:01:54,795 - INFO - Valid Full Name Enter successfully.
+2025-08-20 11:01:54,821 - INFO - Wrong Email (without @) Enter successfully.
+2025-08-20 11:01:54,853 - INFO - Valid Password Enter successfully.
+2025-08-20 11:01:54,879 - INFO - Valid Initial Deposit Amount Enter successfully.
+2025-08-20 11:01:54,916 - INFO - Click on Register button successfully.
+2025-08-20 11:01:54,923 - INFO - Test Passed. Expected Error Message match with Actual Error Message.
+2025-08-20 11:01:54,923 - INFO - TC_MB_CUS_003 Completed..
+2025-08-20 11:01:54,924 - INFO - Script complete.
+2025-08-20 11:01:54,981 - INFO - Ending browser session...
+2025-08-20 11:01:54,981 - INFO - ...................
+2025-08-20 11:01:54,981 - INFO - ...................
+2025-08-20 11:01:54,983 - INFO - Starting browser session with chrome...
+2025-08-20 11:01:55,370 - INFO - chrome browser launched successfully.
+2025-08-20 11:01:56,403 - INFO - URL opened successfully.
+2025-08-20 11:01:56,404 - INFO - TC_MB_CUS_004 Started..
+2025-08-20 11:01:56,404 - INFO - Verify customer registration fails with invalid Email Address (Wrong, without a part following @) and valid Full Name, Password and Initial Deposit.
+2025-08-20 11:01:56,466 - INFO - Open Your Account Button Clicked successfully.
+2025-08-20 11:01:59,530 - INFO - Valid Full Name Enter successfully.
+2025-08-20 11:01:59,557 - INFO - Wrong Email (without a part following @) Enter successfully.
+2025-08-20 11:01:59,583 - INFO - Valid Password Enter successfully.
+2025-08-20 11:01:59,609 - INFO - Valid Initial Deposit Amount Enter successfully.
+2025-08-20 11:01:59,645 - INFO - Click on Register button successfully.
+2025-08-20 11:01:59,652 - INFO - Test Passed. Expected Error Message match with Actual Error Message.
+2025-08-20 11:01:59,652 - INFO - TC_MB_CUS_004 Completed..
+2025-08-20 11:01:59,653 - INFO - Script complete.
+2025-08-20 11:01:59,708 - INFO - Ending browser session...
+2025-08-20 11:01:59,708 - INFO - ...................
+2025-08-20 11:01:59,708 - INFO - ...................
+2025-08-20 11:01:59,709 - INFO - Starting browser session with chrome...
+2025-08-20 11:02:00,092 - INFO - chrome browser launched successfully.
+2025-08-20 11:02:01,125 - INFO - URL opened successfully.
+2025-08-20 11:02:01,126 - INFO - TC_MB_CUS_005 Started..
+2025-08-20 11:02:01,127 - INFO - Verify customer registration fails with invalid Password (Empty) and valid Full Name, Email Address and Initial Deposit.
+2025-08-20 11:02:01,167 - INFO - Open Your Account Button Clicked successfully.
+2025-08-20 11:02:04,231 - INFO - Valid Full Name Enter successfully.
+2025-08-20 11:02:04,258 - INFO - Valid Email Enter successfully.
+2025-08-20 11:02:04,280 - INFO - Invalid (empty) Password Enter successfully.
+2025-08-20 11:02:04,306 - INFO - Valid Initial Deposit Amount Enter successfully.
+2025-08-20 11:02:04,342 - INFO - Click on Register button successfully.
+2025-08-20 11:02:04,348 - INFO - Test Passed. Expected Error Message match with Actual Error Message.
+2025-08-20 11:02:04,349 - INFO - TC_MB_CUS_005 Completed..
+2025-08-20 11:02:04,349 - INFO - Script complete.
+2025-08-20 11:02:04,406 - INFO - Ending browser session...
+2025-08-20 11:02:04,406 - INFO - ...................
+2025-08-20 11:02:04,406 - INFO - ...................
+2025-08-20 11:02:04,407 - INFO - Starting browser session with chrome...
+2025-08-20 11:02:04,805 - INFO - chrome browser launched successfully.
+2025-08-20 11:02:05,879 - INFO - URL opened successfully.
+2025-08-20 11:02:05,881 - INFO - TC_MB_CUS_006 Started..
+2025-08-20 11:02:05,881 - INFO - Verify customer registration fails with invalid Password (< 6 Char) and valid Full Name, Email Address and Initial Deposit.
+2025-08-20 11:02:05,922 - INFO - Open Your Account Button Clicked successfully.
+2025-08-20 11:02:07,990 - INFO - Valid Full Name Enter successfully.
+2025-08-20 11:02:08,017 - INFO - Valid Email Enter successfully.
+2025-08-20 11:02:08,043 - INFO - Invalid (empty) Password Enter successfully.
+2025-08-20 11:02:08,069 - INFO - Valid Initial Deposit Amount Enter successfully.
+2025-08-20 11:02:08,113 - INFO - Click on Register button successfully.
+2025-08-20 11:02:10,157 - INFO - Test Passed. Expected Error Message match with Actual Error Message.
+2025-08-20 11:02:10,157 - INFO - TC_MB_CUS_005 Completed..
+2025-08-20 11:02:10,158 - INFO - Script complete.
+2025-08-20 11:02:10,214 - INFO - Ending browser session...
+2025-08-20 11:02:10,214 - INFO - ...................
+2025-08-20 11:02:10,214 - INFO - ...................
+2025-08-20 11:02:10,215 - INFO - Starting browser session with chrome...
+2025-08-20 11:02:10,618 - INFO - chrome browser launched successfully.
+2025-08-20 11:02:11,641 - INFO - URL opened successfully.
+2025-08-20 11:02:11,642 - INFO - TC_MB_CUS_007 Started..
+2025-08-20 11:02:11,642 - INFO - Verify customer registration fails with invalid Initial Deposit Amount (Empty) and valid Full Name, Email Address and Password.
+2025-08-20 11:02:11,682 - INFO - Open Your Account Button Clicked successfully.
+2025-08-20 11:02:13,743 - INFO - Valid Full Name Enter successfully.
+2025-08-20 11:02:13,771 - INFO - Valid Email Enter successfully.
+2025-08-20 11:02:13,797 - INFO - Valid Password Enter successfully.
+2025-08-20 11:02:13,820 - INFO - Invalid Initial Deposit Amount (empty) Enter successfully.
+2025-08-20 11:02:13,856 - INFO - Click on Register button successfully.
+2025-08-20 11:02:15,876 - INFO - Test Passed. Expected Error Message match with Actual Error Message.
+2025-08-20 11:02:15,876 - INFO - TC_MB_CUS_007 Completed..
+2025-08-20 11:02:15,876 - INFO - Script complete.
+2025-08-20 11:02:15,932 - INFO - Ending browser session...
+2025-08-20 11:02:15,932 - INFO - ...................
+2025-08-20 11:02:15,932 - INFO - ...................
+2025-08-20 11:02:15,933 - INFO - Starting browser session with chrome...
+2025-08-20 11:02:16,321 - INFO - chrome browser launched successfully.
+2025-08-20 11:02:17,595 - INFO - URL opened successfully.
+2025-08-20 11:02:17,596 - INFO - TC_MB_MAN_001 Started..
+2025-08-20 11:02:17,596 - INFO - Verify manager registration fails with invalid (Empty) Full Name and valid Email Address, Password.
+2025-08-20 11:02:17,637 - INFO - Register As Manager Button Clicked successfully.
+2025-08-20 11:02:19,681 - INFO - Empty Full Name Enter successfully.
+2025-08-20 11:02:19,710 - INFO - Valid Email Enter successfully.
+2025-08-20 11:02:19,738 - INFO - Valid Password Enter successfully.
+2025-08-20 11:02:19,775 - INFO - Click on Register button successfully.
+2025-08-20 11:02:19,782 - INFO - Test Passed. Expected Error Message match with Actual Error Message.
+2025-08-20 11:02:19,782 - INFO - TC_MB_MAN_001 Completed..
+2025-08-20 11:02:19,783 - INFO - Script complete.
+2025-08-20 11:02:19,840 - INFO - Ending browser session...
+2025-08-20 11:02:19,840 - INFO - ...................
+2025-08-20 11:02:19,840 - INFO - ...................
+2025-08-20 11:02:19,841 - INFO - Starting browser session with chrome...
+2025-08-20 11:02:20,236 - INFO - chrome browser launched successfully.
+2025-08-20 11:02:21,308 - INFO - URL opened successfully.
+2025-08-20 11:02:21,310 - INFO - TC_MB_MAN_002 Started..
+2025-08-20 11:02:21,310 - INFO - Verify manager registration fails with invalid Email Address (Empty) and valid Full Name, Password.
+2025-08-20 11:02:21,361 - INFO - Register As Manager Button Clicked successfully.
+2025-08-20 11:02:23,425 - INFO - Valid Full Name Enter successfully.
+2025-08-20 11:02:23,446 - INFO - Empty Email Enter successfully.
+2025-08-20 11:02:23,472 - INFO - Valid Password Enter successfully.
+2025-08-20 11:02:23,508 - INFO - Click on Register button successfully.
+2025-08-20 11:02:23,515 - INFO - Test Passed. Expected Error Message match with Actual Error Message.
+2025-08-20 11:02:23,515 - INFO - TC_MB_MAN_002 Completed..
+2025-08-20 11:02:23,516 - INFO - Script complete.
+2025-08-20 11:02:23,572 - INFO - Ending browser session...
+2025-08-20 11:02:23,572 - INFO - ...................
+2025-08-20 11:02:23,572 - INFO - ...................
+2025-08-20 11:02:23,573 - INFO - Starting browser session with chrome...
+2025-08-20 11:02:23,965 - INFO - chrome browser launched successfully.
+2025-08-20 11:02:25,006 - INFO - URL opened successfully.
+2025-08-20 11:02:25,007 - INFO - TC_MB_MAN_003 Started..
+2025-08-20 11:02:25,007 - INFO - Verify manager registration fails with invalid Email Address (Wrong, without @) and valid Full Name, Password.
+2025-08-20 11:02:25,049 - INFO - Register As Manager Button Clicked successfully.
+2025-08-20 11:02:27,110 - INFO - Valid Full Name Enter successfully.
+2025-08-20 11:02:27,137 - INFO - Wrong Email (without @) Enter successfully.
+2025-08-20 11:02:27,164 - INFO - Valid Password Enter successfully.
+2025-08-20 11:02:27,201 - INFO - Click on Register button successfully.
+2025-08-20 11:02:27,208 - INFO - Test Passed. Expected Error Message match with Actual Error Message.
+2025-08-20 11:02:27,208 - INFO - TC_MB_MAN_003 Completed..
+2025-08-20 11:02:27,209 - INFO - Script complete.
+2025-08-20 11:02:27,264 - INFO - Ending browser session...
+2025-08-20 11:02:27,265 - INFO - ...................
+2025-08-20 11:02:27,265 - INFO - ...................
+2025-08-20 11:02:27,267 - INFO - Starting browser session with chrome...
+2025-08-20 11:02:27,675 - INFO - chrome browser launched successfully.
+2025-08-20 11:02:28,704 - INFO - URL opened successfully.
+2025-08-20 11:02:28,704 - INFO - TC_MB_MAN_004 Started..
+2025-08-20 11:02:28,704 - INFO - Verify manager registration fails with invalid Email Address (Wrong, without a part following @) and valid Full Name, Password.
+2025-08-20 11:02:28,744 - INFO - Register As Manager Button Clicked successfully.
+2025-08-20 11:02:31,817 - INFO - Valid Full Name Enter successfully.
+2025-08-20 11:02:31,843 - INFO - Wrong Email (without a part following @) Enter successfully.
+2025-08-20 11:02:31,869 - INFO - Valid Password Enter successfully.
+2025-08-20 11:02:31,906 - INFO - Click on Register button successfully.
+2025-08-20 11:02:31,913 - INFO - Test Passed. Expected Error Message match with Actual Error Message.
+2025-08-20 11:02:31,914 - INFO - TC_MB_CUS_004 Completed..
+2025-08-20 11:02:31,914 - INFO - Script complete.
+2025-08-20 11:02:31,970 - INFO - Ending browser session...
+2025-08-20 11:02:31,970 - INFO - ...................
+2025-08-20 11:02:31,970 - INFO - ...................
+2025-08-20 11:02:31,971 - INFO - Starting browser session with chrome...
+2025-08-20 11:02:32,347 - INFO - chrome browser launched successfully.
+2025-08-20 11:02:33,397 - INFO - URL opened successfully.
+2025-08-20 11:02:33,397 - INFO - TC_MB_MAN_005 Started..
+2025-08-20 11:02:33,397 - INFO - Verify manager registration fails with invalid Password (< 6 Char) and valid Full Name, Email Address.
+2025-08-20 11:02:33,436 - INFO - Register As Manager Button Clicked successfully.
+2025-08-20 11:02:36,503 - INFO - Valid Full Name Enter successfully.
+2025-08-20 11:02:36,531 - INFO - Valid Email Enter successfully.
+2025-08-20 11:02:36,556 - INFO - Invalid (empty) Password Enter successfully.
+2025-08-20 11:02:36,599 - INFO - Click on Register button successfully.
+2025-08-20 11:02:36,601 - INFO - Script complete.
+2025-08-20 11:02:36,657 - INFO - Ending browser session...
+2025-08-20 11:02:36,657 - INFO - ...................
+2025-08-20 11:02:36,657 - INFO - ...................
